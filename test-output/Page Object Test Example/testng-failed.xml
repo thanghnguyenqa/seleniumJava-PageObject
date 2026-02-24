@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Page Object Test Example]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Sample test(failed)">
+    <parameter name="appURL" value="https://hrm.anhtester.com/erp/login"/>
+    <parameter name="browserType" value="chrome"/>
+    <classes>
+      <class name="PageObject.Bai17.Testcases.LoginTest">
+        <methods>
+          <include name="loginOtherCaseTC"/>
+          <include name="initializeTestBaseSetup"/>
+          <include name="setupDriver"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- PageObject.Bai17.Testcases.LoginTest -->
+    </classes>
+  </test> <!-- Sample test(failed) -->
+</suite> <!-- Failed suite [Page Object Test Example] -->

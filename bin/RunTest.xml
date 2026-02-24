@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Page Object Test Example">
+
+	<test name="Sample test">
+		<parameter name="browserType" value="chrome" />
+		<parameter name="appURL" 
+				value="https://hrm.anhtester.com/erp/login" />
+		<classes>
+			<class name="PageObject.Bai17.Testcases.LoginTest">
+			<!-- 	<methods>
+					<include name="loginTC"></include>
+				</methods>	-->
+			</class>
+		</classes>
+	</test>
+</suite>
